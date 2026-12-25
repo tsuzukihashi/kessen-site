@@ -27,7 +27,7 @@
 <h1>問題の誤りを知らせる</h1>
 <p>知らせてくださって、ありがとうございます。手本・採点・図の誤字など、気づいたことをメールで送ってください。確かめて、次の版で直します。</p>
 <p>問題の番号：<span class="qid" data-qid>（番号なし）</span></p>
-<p><a class="cta" data-mail href="mailto:ryo.tsuzukihashi@tsuzukit.com">メールで知らせる</a></p>
+<p><a class="cta" data-mail href="https://tsuzukit.com/contact/?app=kessen">メールで知らせる</a></p>
 <p class="note">ボタンを押すと、問題の番号が入ったメールの下書きが開きます。このページは、番号のほかには何も受け取りません。Cookie も使いません。</p>
 <script>
 (function () {
@@ -37,7 +37,7 @@
   if (q) { root.querySelector("[data-qid]").textContent = q; }
   var subject = "けっせん 問題の誤り" + (q ? "（" + q + "）" : "");
   var body = "問題の番号: " + (q || "（No.1〜13。分かれば）") + "\n気づいたこと:\n";
-  root.querySelector("[data-mail]").href = "mailto:ryo.tsuzukihashi@tsuzukit.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  root.querySelector("[data-mail]").href = "https://tsuzukit.com/contact/?app=kessen" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
 })();
 </script>
 </article>
@@ -59,7 +59,7 @@
 <h1>Report a Mistake</h1>
 <p>Thank you for letting us know. Please email what you noticed: a wrong answer, a wrong explanation, a typo, anything. We will check it and fix it in the next version. You can write in English or Japanese.</p>
 <p>Question number: <span class="qid" data-qid>(none)</span></p>
-<p><a class="cta" data-mail href="mailto:ryo.tsuzukihashi@tsuzukit.com">Report by Email</a></p>
+<p><a class="cta" data-mail href="https://tsuzukit.com/contact/?app=kessen">Report by Email</a></p>
 <p class="note">The button opens an email draft with the question number filled in. This page receives nothing other than the number, and it uses no cookies.</p>
 <script>
 (function () {
@@ -69,7 +69,7 @@
   if (q) { root.querySelector("[data-qid]").textContent = q; }
   var subject = "Kessen: mistake in a question" + (q ? " (" + q + ")" : "");
   var body = "Question number: " + (q || "(if you know it)") + "\nWhat you noticed:\n";
-  root.querySelector("[data-mail]").href = "mailto:ryo.tsuzukihashi@tsuzukit.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  root.querySelector("[data-mail]").href = "https://tsuzukit.com/contact/?app=kessen" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
 })();
 </script>
 </article>
